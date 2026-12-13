@@ -2,6 +2,10 @@
   - my-sans:
     - "sans"
     - "sans-serif"
+    -+ "sans-serif-thin"
+    -+ "sans-serif-black"
+    -+ "sans-serif-light"
+    -+ "sans-serif-medium"
     - "-apple-system"
     - "Segoe UI Webfont"
     - "Segoe UI"
@@ -9,13 +13,23 @@
     - "Tahoma"
     - "Ubuntu"
     - "Roboto"
+    - "Lucida Sans Unicode"
+    - "YouTube Marquee"
   - my-serif:
     - "serif"
-    - "times"
-    - "times new roman"
+    -+ "serif-thin"
+    -+ "serif-black"
+    -+ "serif-light"
+    -+ "serif-medium"
+    - "Times"
+    - "Times New Roman"
   - my-mono:
     - "mono"
     - "monospace"
+    -+ "serif-monospace"
+    -+ "sans-serif-monospace"
+    - "Courier New"
+    - "Courier"
 
 ---val---:
   - my-item-sym:
