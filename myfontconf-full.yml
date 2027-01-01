@@ -1,6 +1,5 @@
 ---key---:
   - my-sans:
-    - "sans"
     - "sans-serif"
     -+ "sans-serif-thin"
     -+ "sans-serif-black"
@@ -24,7 +23,6 @@
     - "Times"
     - "Times New Roman"
   - my-mono:
-    - "mono"
     - "monospace"
     -+ "serif-monospace"
     -+ "sans-serif-monospace"

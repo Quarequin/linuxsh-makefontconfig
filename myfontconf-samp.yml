@@ -1,0 +1,62 @@
+---key---:
+  - my-sans:
+    - "sans-serif"
+    -+ "sans-serif-thin"
+    -+ "sans-serif-black"
+    -+ "sans-serif-light"
+    -+ "sans-serif-medium"
+    - "-apple-system"
+    - "Segoe UI Webfont"
+    - "Segoe UI"
+    - "Arial"
+    - "Tahoma"
+    - "Ubuntu"
+    - "Roboto"
+    - "Lucida Sans Unicode"
+    - "YouTube Marquee"
+  - my-serif:
+    - "serif"
+    -+ "serif-thin"
+    -+ "serif-black"
+    -+ "serif-light"
+    -+ "serif-medium"
+    - "Times"
+    - "Times New Roman"
+  - my-mono:
+    - "monospace"
+    -+ "serif-monospace"
+    -+ "sans-serif-monospace"
+    - "Courier New"
+    - "Courier"
+
+---val---:
+  - my-item-sym:
+    - "Noto Color Emoji"
+    - "Noto Music"
+  - my-pub:
+    - "Go Noto Kurrent-Regular"
+    - "Go Noto CJKCore"
+    - "Go Noto Asia Historical"
+  - my-sans:
+    - "Go Noto Current-Regular"
+    - "Go Noto Ancient"
+    --- my-pub
+    --- my-item-sym
+  - my-serif:
+    - "Go Noto Current Serif"
+    - "Go Noto Ancient Serif"
+    --- my-pub
+    --- my-item-sym
+
+  - my-mono:
+    - "DejaVu Sans Mono"
+    - "Liberation Mono"
+    - "Monaco"
+    - "Noto Mono"
+    - "Noto Sans Mono"
+    - "Noto Sans Mono CJK HK"
+    - "Noto Sans Mono CJK JP"
+    - "Noto Sans Mono CJK KR"
+    - "Noto Sans Mono CJK SC"
+    - "Noto Sans Mono CJK TC"
+    --- my-sans
