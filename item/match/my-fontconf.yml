@@ -1,0 +1,98 @@
+- match: "my Sans"
+  test:
+    . name: family
+    string: sans-serif
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto Current-Regular"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto Ancient"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto Kurrent-Regular"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto CJKCore"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto Asia Historical"
+
+- match: "my Serif"
+  test:
+    . name: family
+    string: serif
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto Current Serif"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto Ancient Serif"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto Kurrent-Regular"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto CJKCore"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto Asia Historical"
+
+- match: "my Mono"
+  test:
+    . name: family
+    string: monospace
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Noto Sans Mono"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Noto Sans Mono CJK HK"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Noto Sans Mono CJK JP"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Noto Sans Mono CJK KR"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Noto Sans Mono CJK SC"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Noto Sans Mono CJK TC"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto Current-Regular"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto Ancient"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto Kurrent-Regular"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto CJKCore"
+  ed:
+    . name: family
+    . mode: prepend
+    string: "Go Noto Asia Historical"
