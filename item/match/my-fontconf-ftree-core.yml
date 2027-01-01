@@ -1,0 +1,1383 @@
+# Fontconfig match rules structured as: font-type > langset > fontname
+# Generated from my-fontconf-full_2.yml
+# Compatible with make.sh -m match
+
+# =====================================================================
+# 1. SANS-SERIF (font-type: sans-serif)
+# =====================================================================
+
+- match: "sans-serif > th > Noto Sans Thai"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "th"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Thai"
+
+- match: "sans-serif > lo > Noto Sans Lao"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "lo"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Lao"
+
+- match: "sans-serif > km > Noto Sans Khmer"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "km"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Khmer"
+
+- match: "sans-serif > my > Noto Sans Myanmar"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "my"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Myanmar"
+
+- match: "sans-serif > ja > Noto Sans CJK JP"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ja"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans CJK JP"
+
+- match: "sans-serif > ko > Noto Sans CJK KR"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ko"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans CJK KR"
+
+- match: "sans-serif > zh-cn > Noto Sans CJK SC"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "zh-cn"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans CJK SC"
+
+- match: "sans-serif > zh-tw > Noto Sans CJK TC"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "zh-tw"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans CJK TC"
+
+- match: "sans-serif > zh-hk > Noto Sans CJK HK"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "zh-hk"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans CJK HK"
+
+- match: "sans-serif > ar > Noto Sans Arabic"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ar"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Arabic"
+
+- match: "sans-serif > he > Noto Sans Hebrew"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "he"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Hebrew"
+
+- match: "sans-serif > hi > Noto Sans Devanagari"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "hi"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Devanagari"
+
+- match: "sans-serif > bn > Noto Sans Bengali"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "bn"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Bengali"
+
+- match: "sans-serif > ta > Noto Sans Tamil"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ta"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Tamil"
+
+- match: "sans-serif > te > Noto Sans Telugu"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "te"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Telugu"
+
+- match: "sans-serif > si > Noto Sans Sinhala"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "si"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Sinhala"
+
+- match: "sans-serif > gu > Noto Sans Gujarati"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "gu"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Gujarati"
+
+- match: "sans-serif > kn > Noto Sans Kannada"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "kn"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Kannada"
+
+- match: "sans-serif > ml > Noto Sans Malayalam"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ml"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Malayalam"
+
+- match: "sans-serif > pa > Noto Sans Gurmukhi"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "pa"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Gurmukhi"
+
+- match: "sans-serif > ka > Noto Sans Georgian"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ka"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Georgian"
+
+- match: "sans-serif > hy > Noto Sans Armenian"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "hy"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Armenian"
+
+- match: "sans-serif > am > Noto Sans Ethiopic"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "am"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Ethiopic"
+
+- match: "sans-serif > default > Noto Sans & Symbols"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "sans-serif"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Sans"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Sans Symbols"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Sans Symbols2"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Sans Math"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Color Emoji"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Music"
+
+
+# =====================================================================
+# 2. SERIF (font-type: serif)
+# =====================================================================
+
+- match: "serif > th > Noto Serif Thai"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "th"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Thai"
+
+- match: "serif > lo > Noto Serif Lao"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "lo"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Lao"
+
+- match: "serif > km > Noto Serif Khmer"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "km"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Khmer"
+
+- match: "serif > my > Noto Serif Myanmar"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "my"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Myanmar"
+
+- match: "serif > ja > Noto Serif CJK JP"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ja"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif CJK JP"
+
+- match: "serif > ko > Noto Serif CJK KR"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ko"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif CJK KR"
+
+- match: "serif > zh-cn > Noto Serif CJK SC"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "zh-cn"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif CJK SC"
+
+- match: "serif > zh-tw > Noto Serif CJK TC"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "zh-tw"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif CJK TC"
+
+- match: "serif > zh-hk > Noto Serif CJK HK"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "zh-hk"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif CJK HK"
+
+- match: "serif > he > Noto Serif Hebrew"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "he"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Hebrew"
+
+- match: "serif > hi > Noto Serif Devanagari"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "hi"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Devanagari"
+
+- match: "serif > bn > Noto Serif Bengali"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "bn"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Bengali"
+
+- match: "serif > ta > Noto Serif Tamil"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ta"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Tamil"
+
+- match: "serif > te > Noto Serif Telugu"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "te"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Telugu"
+
+- match: "serif > si > Noto Serif Sinhala"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "si"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Sinhala"
+
+- match: "serif > gu > Noto Serif Gujarati"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "gu"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Gujarati"
+
+- match: "serif > kn > Noto Serif Kannada"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "kn"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Kannada"
+
+- match: "serif > ml > Noto Serif Malayalam"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ml"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Malayalam"
+
+- match: "serif > pa > Noto Serif Gurmukhi"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "pa"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Gurmukhi"
+
+- match: "serif > ka > Noto Serif Georgian"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ka"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Georgian"
+
+- match: "serif > hy > Noto Serif Armenian"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "hy"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Armenian"
+
+- match: "serif > am > Noto Serif Ethiopic"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "am"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Ethiopic"
+
+- match: "serif > bo > Noto Serif Tibetan"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "bo"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Serif Tibetan"
+
+- match: "serif > default > Noto Serif & Emoji"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "serif"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Serif"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Color Emoji"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Music"
+
+
+# =====================================================================
+# 3. MONOSPACE (font-type: monospace)
+# =====================================================================
+
+- match: "monospace > ja > Noto Sans Mono CJK JP"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ja"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Mono CJK JP"
+
+- match: "monospace > ko > Noto Sans Mono CJK KR"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ko"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Mono CJK KR"
+
+- match: "monospace > zh-cn > Noto Sans Mono CJK SC"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "zh-cn"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Mono CJK SC"
+
+- match: "monospace > zh-tw > Noto Sans Mono CJK TC"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "zh-tw"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Mono CJK TC"
+
+- match: "monospace > zh-hk > Noto Sans Mono CJK HK"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "zh-hk"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Mono CJK HK"
+
+- match: "monospace > th > Noto Sans Thai"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "th"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Thai"
+
+- match: "monospace > lo > Noto Sans Lao"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "lo"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Lao"
+
+- match: "monospace > km > Noto Sans Khmer"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "km"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Khmer"
+
+- match: "monospace > my > Noto Sans Myanmar"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "my"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Myanmar"
+
+- match: "monospace > ja > Noto Sans CJK JP"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ja"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans CJK JP"
+
+- match: "monospace > ko > Noto Sans CJK KR"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ko"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans CJK KR"
+
+- match: "monospace > zh-cn > Noto Sans CJK SC"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "zh-cn"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans CJK SC"
+
+- match: "monospace > zh-tw > Noto Sans CJK TC"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "zh-tw"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans CJK TC"
+
+- match: "monospace > zh-hk > Noto Sans CJK HK"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "zh-hk"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans CJK HK"
+
+- match: "monospace > ar > Noto Sans Arabic"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ar"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Arabic"
+
+- match: "monospace > he > Noto Sans Hebrew"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "he"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Hebrew"
+
+- match: "monospace > hi > Noto Sans Devanagari"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "hi"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Devanagari"
+
+- match: "monospace > bn > Noto Sans Bengali"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "bn"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Bengali"
+
+- match: "monospace > ta > Noto Sans Tamil"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ta"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Tamil"
+
+- match: "monospace > te > Noto Sans Telugu"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "te"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Telugu"
+
+- match: "monospace > si > Noto Sans Sinhala"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "si"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Sinhala"
+
+- match: "monospace > gu > Noto Sans Gujarati"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "gu"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Gujarati"
+
+- match: "monospace > kn > Noto Sans Kannada"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "kn"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Kannada"
+
+- match: "monospace > ml > Noto Sans Malayalam"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ml"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Malayalam"
+
+- match: "monospace > pa > Noto Sans Gurmukhi"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "pa"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Gurmukhi"
+
+- match: "monospace > ka > Noto Sans Georgian"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "ka"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Georgian"
+
+- match: "monospace > hy > Noto Sans Armenian"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "hy"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Armenian"
+
+- match: "monospace > am > Noto Sans Ethiopic"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  test:
+    . name: lang
+    . cmp: contains
+    langset:
+      - "am"
+  ed:
+    . name: family
+    . mode: prepend
+    . binding: weak
+    string: "Noto Sans Ethiopic"
+
+- match: "monospace > default > Noto Sans & Symbols"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Sans"
+
+- match: "monospace > default > Noto Sans Mono & Symbols"
+  . target: pattern
+  test:
+    . name: family
+    . cmp: eq
+    string: "monospace"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Sans Mono"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Sans Symbols"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Sans Symbols2"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Sans Math"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Color Emoji"
+  ed:
+    . name: family
+    . mode: append
+    . binding: weak
+    string: "Noto Music"

@@ -6,11 +6,10 @@
 # 1. SANS-SERIF (font-type: sans-serif)
 # =====================================================================
 
-- match: "sans-serif > th > Noto Sans Thai"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -23,11 +22,10 @@
     . binding: weak
     string: "Noto Sans Thai"
 
-- match: "sans-serif > lo > Noto Sans Lao"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -40,11 +38,10 @@
     . binding: weak
     string: "Noto Sans Lao"
 
-- match: "sans-serif > km > Noto Sans Khmer"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -57,11 +54,10 @@
     . binding: weak
     string: "Noto Sans Khmer"
 
-- match: "sans-serif > my > Noto Sans Myanmar"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -74,11 +70,10 @@
     . binding: weak
     string: "Noto Sans Myanmar"
 
-- match: "sans-serif > ja > Noto Sans CJK JP"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -91,11 +86,10 @@
     . binding: weak
     string: "Noto Sans CJK JP"
 
-- match: "sans-serif > ko > Noto Sans CJK KR"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -108,11 +102,10 @@
     . binding: weak
     string: "Noto Sans CJK KR"
 
-- match: "sans-serif > zh-cn > Noto Sans CJK SC"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -125,11 +118,10 @@
     . binding: weak
     string: "Noto Sans CJK SC"
 
-- match: "sans-serif > zh-tw > Noto Sans CJK TC"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -142,11 +134,10 @@
     . binding: weak
     string: "Noto Sans CJK TC"
 
-- match: "sans-serif > zh-hk > Noto Sans CJK HK"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -159,11 +150,10 @@
     . binding: weak
     string: "Noto Sans CJK HK"
 
-- match: "sans-serif > ar > Noto Sans Arabic"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -176,11 +166,10 @@
     . binding: weak
     string: "Noto Sans Arabic"
 
-- match: "sans-serif > he > Noto Sans Hebrew"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -193,11 +182,10 @@
     . binding: weak
     string: "Noto Sans Hebrew"
 
-- match: "sans-serif > hi > Noto Sans Devanagari"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -210,11 +198,10 @@
     . binding: weak
     string: "Noto Sans Devanagari"
 
-- match: "sans-serif > bn > Noto Sans Bengali"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -227,11 +214,10 @@
     . binding: weak
     string: "Noto Sans Bengali"
 
-- match: "sans-serif > ta > Noto Sans Tamil"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -244,11 +230,10 @@
     . binding: weak
     string: "Noto Sans Tamil"
 
-- match: "sans-serif > te > Noto Sans Telugu"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -261,11 +246,10 @@
     . binding: weak
     string: "Noto Sans Telugu"
 
-- match: "sans-serif > si > Noto Sans Sinhala"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -278,11 +262,10 @@
     . binding: weak
     string: "Noto Sans Sinhala"
 
-- match: "sans-serif > gu > Noto Sans Gujarati"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -295,11 +278,10 @@
     . binding: weak
     string: "Noto Sans Gujarati"
 
-- match: "sans-serif > kn > Noto Sans Kannada"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -312,11 +294,10 @@
     . binding: weak
     string: "Noto Sans Kannada"
 
-- match: "sans-serif > ml > Noto Sans Malayalam"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -329,11 +310,10 @@
     . binding: weak
     string: "Noto Sans Malayalam"
 
-- match: "sans-serif > pa > Noto Sans Gurmukhi"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -346,11 +326,10 @@
     . binding: weak
     string: "Noto Sans Gurmukhi"
 
-- match: "sans-serif > ka > Noto Sans Georgian"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -363,11 +342,10 @@
     . binding: weak
     string: "Noto Sans Georgian"
 
-- match: "sans-serif > hy > Noto Sans Armenian"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -380,11 +358,10 @@
     . binding: weak
     string: "Noto Sans Armenian"
 
-- match: "sans-serif > am > Noto Sans Ethiopic"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   test:
     . name: lang
@@ -397,11 +374,10 @@
     . binding: weak
     string: "Noto Sans Ethiopic"
 
-- match: "sans-serif > default > Noto Sans & Symbols"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "sans-serif"
   ed:
     . name: family
@@ -439,11 +415,10 @@
 # 2. SERIF (font-type: serif)
 # =====================================================================
 
-- match: "serif > th > Noto Serif Thai"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -456,11 +431,10 @@
     . binding: weak
     string: "Noto Serif Thai"
 
-- match: "serif > lo > Noto Serif Lao"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -473,11 +447,10 @@
     . binding: weak
     string: "Noto Serif Lao"
 
-- match: "serif > km > Noto Serif Khmer"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -490,11 +463,10 @@
     . binding: weak
     string: "Noto Serif Khmer"
 
-- match: "serif > my > Noto Serif Myanmar"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -507,11 +479,10 @@
     . binding: weak
     string: "Noto Serif Myanmar"
 
-- match: "serif > ja > Noto Serif CJK JP"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -524,11 +495,10 @@
     . binding: weak
     string: "Noto Serif CJK JP"
 
-- match: "serif > ko > Noto Serif CJK KR"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -541,11 +511,10 @@
     . binding: weak
     string: "Noto Serif CJK KR"
 
-- match: "serif > zh-cn > Noto Serif CJK SC"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -558,11 +527,10 @@
     . binding: weak
     string: "Noto Serif CJK SC"
 
-- match: "serif > zh-tw > Noto Serif CJK TC"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -575,11 +543,10 @@
     . binding: weak
     string: "Noto Serif CJK TC"
 
-- match: "serif > zh-hk > Noto Serif CJK HK"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -592,11 +559,10 @@
     . binding: weak
     string: "Noto Serif CJK HK"
 
-- match: "serif > he > Noto Serif Hebrew"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -609,11 +575,10 @@
     . binding: weak
     string: "Noto Serif Hebrew"
 
-- match: "serif > hi > Noto Serif Devanagari"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -626,11 +591,10 @@
     . binding: weak
     string: "Noto Serif Devanagari"
 
-- match: "serif > bn > Noto Serif Bengali"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -643,11 +607,10 @@
     . binding: weak
     string: "Noto Serif Bengali"
 
-- match: "serif > ta > Noto Serif Tamil"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -660,11 +623,10 @@
     . binding: weak
     string: "Noto Serif Tamil"
 
-- match: "serif > te > Noto Serif Telugu"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -677,11 +639,10 @@
     . binding: weak
     string: "Noto Serif Telugu"
 
-- match: "serif > si > Noto Serif Sinhala"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -694,11 +655,10 @@
     . binding: weak
     string: "Noto Serif Sinhala"
 
-- match: "serif > gu > Noto Serif Gujarati"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -711,11 +671,10 @@
     . binding: weak
     string: "Noto Serif Gujarati"
 
-- match: "serif > kn > Noto Serif Kannada"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -728,11 +687,10 @@
     . binding: weak
     string: "Noto Serif Kannada"
 
-- match: "serif > ml > Noto Serif Malayalam"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -745,11 +703,10 @@
     . binding: weak
     string: "Noto Serif Malayalam"
 
-- match: "serif > pa > Noto Serif Gurmukhi"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -762,11 +719,10 @@
     . binding: weak
     string: "Noto Serif Gurmukhi"
 
-- match: "serif > ka > Noto Serif Georgian"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -779,11 +735,10 @@
     . binding: weak
     string: "Noto Serif Georgian"
 
-- match: "serif > hy > Noto Serif Armenian"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -796,11 +751,10 @@
     . binding: weak
     string: "Noto Serif Armenian"
 
-- match: "serif > am > Noto Serif Ethiopic"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -813,11 +767,10 @@
     . binding: weak
     string: "Noto Serif Ethiopic"
 
-- match: "serif > bo > Noto Serif Tibetan"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   test:
     . name: lang
@@ -830,11 +783,10 @@
     . binding: weak
     string: "Noto Serif Tibetan"
 
-- match: "serif > default > Noto Serif & Emoji"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "serif"
   ed:
     . name: family
@@ -857,11 +809,10 @@
 # 3. MONOSPACE (font-type: monospace)
 # =====================================================================
 
-- match: "monospace > ja > Noto Sans Mono CJK JP"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -874,11 +825,10 @@
     . binding: weak
     string: "Noto Sans Mono CJK JP"
 
-- match: "monospace > ko > Noto Sans Mono CJK KR"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -891,11 +841,10 @@
     . binding: weak
     string: "Noto Sans Mono CJK KR"
 
-- match: "monospace > zh-cn > Noto Sans Mono CJK SC"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -908,11 +857,10 @@
     . binding: weak
     string: "Noto Sans Mono CJK SC"
 
-- match: "monospace > zh-tw > Noto Sans Mono CJK TC"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -925,11 +873,10 @@
     . binding: weak
     string: "Noto Sans Mono CJK TC"
 
-- match: "monospace > zh-hk > Noto Sans Mono CJK HK"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -942,11 +889,10 @@
     . binding: weak
     string: "Noto Sans Mono CJK HK"
 
-- match: "monospace > th > Noto Sans Thai"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -959,11 +905,10 @@
     . binding: weak
     string: "Noto Sans Thai"
 
-- match: "monospace > lo > Noto Sans Lao"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -976,11 +921,10 @@
     . binding: weak
     string: "Noto Sans Lao"
 
-- match: "monospace > km > Noto Sans Khmer"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -993,11 +937,10 @@
     . binding: weak
     string: "Noto Sans Khmer"
 
-- match: "monospace > my > Noto Sans Myanmar"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1010,11 +953,10 @@
     . binding: weak
     string: "Noto Sans Myanmar"
 
-- match: "monospace > ja > Noto Sans CJK JP"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1027,11 +969,10 @@
     . binding: weak
     string: "Noto Sans CJK JP"
 
-- match: "monospace > ko > Noto Sans CJK KR"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1044,11 +985,10 @@
     . binding: weak
     string: "Noto Sans CJK KR"
 
-- match: "monospace > zh-cn > Noto Sans CJK SC"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1061,11 +1001,10 @@
     . binding: weak
     string: "Noto Sans CJK SC"
 
-- match: "monospace > zh-tw > Noto Sans CJK TC"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1078,11 +1017,10 @@
     . binding: weak
     string: "Noto Sans CJK TC"
 
-- match: "monospace > zh-hk > Noto Sans CJK HK"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1095,11 +1033,10 @@
     . binding: weak
     string: "Noto Sans CJK HK"
 
-- match: "monospace > ar > Noto Sans Arabic"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1112,11 +1049,10 @@
     . binding: weak
     string: "Noto Sans Arabic"
 
-- match: "monospace > he > Noto Sans Hebrew"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1129,11 +1065,10 @@
     . binding: weak
     string: "Noto Sans Hebrew"
 
-- match: "monospace > hi > Noto Sans Devanagari"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1146,11 +1081,10 @@
     . binding: weak
     string: "Noto Sans Devanagari"
 
-- match: "monospace > bn > Noto Sans Bengali"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1163,11 +1097,10 @@
     . binding: weak
     string: "Noto Sans Bengali"
 
-- match: "monospace > ta > Noto Sans Tamil"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1180,11 +1113,10 @@
     . binding: weak
     string: "Noto Sans Tamil"
 
-- match: "monospace > te > Noto Sans Telugu"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1197,11 +1129,10 @@
     . binding: weak
     string: "Noto Sans Telugu"
 
-- match: "monospace > si > Noto Sans Sinhala"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1214,11 +1145,10 @@
     . binding: weak
     string: "Noto Sans Sinhala"
 
-- match: "monospace > gu > Noto Sans Gujarati"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1231,11 +1161,10 @@
     . binding: weak
     string: "Noto Sans Gujarati"
 
-- match: "monospace > kn > Noto Sans Kannada"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1248,11 +1177,10 @@
     . binding: weak
     string: "Noto Sans Kannada"
 
-- match: "monospace > ml > Noto Sans Malayalam"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1265,11 +1193,10 @@
     . binding: weak
     string: "Noto Sans Malayalam"
 
-- match: "monospace > pa > Noto Sans Gurmukhi"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1282,11 +1209,10 @@
     . binding: weak
     string: "Noto Sans Gurmukhi"
 
-- match: "monospace > ka > Noto Sans Georgian"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1299,11 +1225,10 @@
     . binding: weak
     string: "Noto Sans Georgian"
 
-- match: "monospace > hy > Noto Sans Armenian"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1316,11 +1241,10 @@
     . binding: weak
     string: "Noto Sans Armenian"
 
-- match: "monospace > am > Noto Sans Ethiopic"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   test:
     . name: lang
@@ -1333,11 +1257,10 @@
     . binding: weak
     string: "Noto Sans Ethiopic"
 
-- match: "monospace > default > Noto Sans & Symbols"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   ed:
     . name: family
@@ -1345,11 +1268,10 @@
     . binding: weak
     string: "Noto Sans"
 
-- match: "monospace > default > Noto Sans Mono & Symbols"
+- match:
   . target: pattern
   test:
     . name: family
-    . cmp: eq
     string: "monospace"
   ed:
     . name: family

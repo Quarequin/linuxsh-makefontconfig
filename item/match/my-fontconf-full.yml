@@ -34,695 +34,695 @@
     string: "YouTube Marquee"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Adlam"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Adlam Unjoined"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Anatolian Hieroglyphs"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans AnatoHiero"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Arabic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Armenian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Avestan"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Balinese"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Bamum"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Bassa Vah"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Batak"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Bengali"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Bhaiksuki"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Brahmi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Buginese"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Buhid"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Canadian Aboriginal"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans CanAborig"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Carian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Caucasian Albanian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans CaucAlban"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Chakma"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Cham"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Cherokee"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans CJK HK"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans CJK JP"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans CJK KR"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans CJK SC"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans CJK TC"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Coptic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Cuneiform"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Cypriot"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Deseret"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Devanagari"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Display"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Duployan"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Egyptian Hieroglyphs"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans EgyptHiero"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Elbasan"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Elymaic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Ethiopic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Georgian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Glagolitic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Gothic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Grantha"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Gujarati"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Gunjala Gondi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Gurmukhi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Hanifi Rohingya"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Hanunoo"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Hatran"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Hebrew"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Imperial Aramaic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans ImpAramaic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Indic Siyaq Numbers"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Inscriptional Pahlavi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans InsPahlavi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Inscriptional Parthian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans InsParthi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Javanese"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Kaithi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Kannada"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Kayah Li"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Kharoshthi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Khmer"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Khojki"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Khudawadi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Lao"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Lepcha"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Limbu"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Linear A"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Linear B"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Lisu"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Lycian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Lydian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mahajani"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Malayalam"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mandaic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Manichaean"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Marchen"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Masaram Gondi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Math"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mayan Numerals"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Medefaidrin"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Meetei Mayek"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mende Kikakui"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Meroitic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Miao"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Modi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mongolian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mro"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Multani"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Myanmar"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Nabataean"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Newa"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans New Tai Lue"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans NKo"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Nushu"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Ogham"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Ol Chiki"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old Hungarian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans OldHung"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old Italic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old North Arabian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans OldNorArab"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old Permic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old Persian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old Sogdian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old South Arabian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans OldSouArab"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old Turkic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Oriya"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Osage"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Osmanya"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Pahawh Hmong"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Palmyrene"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Pau Cin Hau"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans PhagsPa"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Phoenician"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Psalter Pahlavi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans PsaPahlavi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Rejang"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Runic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Samaritan"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Saurashtra"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Sharada"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Shavian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Siddham"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans SignWriting"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans SignWrit"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Sinhala"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Sogdian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Sora Sompeng"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Soyombo"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Sundanese"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Syloti Nagri"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Symbols"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Symbols2"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Syriac"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tagalog"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tagbanwa"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tai Le"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tai Tham"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tai Viet"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Takri"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tamil"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tamil Supplement"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Telugu"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Thaana"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Thai"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Adrar"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Agraw Imazighen"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Ahaggar"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Air"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh APT"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Azawagh"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Ghat"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Hawad"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Rhissa Ixa"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh SIL"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Tawellemmet"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tirhuta"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Ugaritic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Vai"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Wancho"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Warang Citi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Yi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Zanabazar Square"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Zanabazar"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Color Emoji"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Music"
 
 - match: "my Serif"
@@ -738,147 +738,147 @@
   my-mono:
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Ahom"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Armenian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Balinese"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Bengali"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif CJK HK"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif CJK JP"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif CJK KR"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif CJK SC"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif CJK TC"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Devanagari"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Display"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Dogra"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Ethiopic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Georgian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Grantha"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Gujarati"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Gurmukhi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Hebrew"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Hmong Nyiakeng"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Kannada"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Khmer"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Khojki"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Lao"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Malayalam"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Myanmar"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Sinhala"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Tamil"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Tamil Slanted"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Tangut"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Telugu"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Thai"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Tibetan"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Serif Yezidi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Color Emoji"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Music"
 
 - match: "my Mono"
@@ -896,717 +896,717 @@
     string: "Courier"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mono"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mono CJK HK"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mono CJK JP"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mono CJK KR"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mono CJK SC"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mono CJK TC"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Adlam"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Adlam Unjoined"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Anatolian Hieroglyphs"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans AnatoHiero"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Arabic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Armenian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Avestan"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Balinese"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Bamum"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Bassa Vah"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Batak"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Bengali"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Bhaiksuki"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Brahmi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Buginese"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Buhid"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Canadian Aboriginal"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans CanAborig"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Carian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Caucasian Albanian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans CaucAlban"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Chakma"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Cham"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Cherokee"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans CJK HK"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans CJK JP"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans CJK KR"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans CJK SC"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans CJK TC"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Coptic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Cuneiform"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Cypriot"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Deseret"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Devanagari"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Display"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Duployan"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Egyptian Hieroglyphs"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans EgyptHiero"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Elbasan"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Elymaic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Ethiopic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Georgian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Glagolitic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Gothic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Grantha"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Gujarati"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Gunjala Gondi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Gurmukhi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Hanifi Rohingya"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Hanunoo"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Hatran"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Hebrew"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Imperial Aramaic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans ImpAramaic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Indic Siyaq Numbers"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Inscriptional Pahlavi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans InsPahlavi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Inscriptional Parthian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans InsParthi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Javanese"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Kaithi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Kannada"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Kayah Li"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Kharoshthi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Khmer"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Khojki"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Khudawadi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Lao"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Lepcha"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Limbu"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Linear A"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Linear B"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Lisu"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Lycian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Lydian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mahajani"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Malayalam"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mandaic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Manichaean"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Marchen"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Masaram Gondi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Math"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mayan Numerals"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Medefaidrin"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Meetei Mayek"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mende Kikakui"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Meroitic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Miao"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Modi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mongolian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Mro"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Multani"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Myanmar"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Nabataean"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Newa"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans New Tai Lue"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans NKo"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Nushu"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Ogham"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Ol Chiki"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old Hungarian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans OldHung"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old Italic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old North Arabian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans OldNorArab"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old Permic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old Persian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old Sogdian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old South Arabian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans OldSouArab"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Old Turkic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Oriya"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Osage"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Osmanya"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Pahawh Hmong"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Palmyrene"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Pau Cin Hau"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans PhagsPa"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Phoenician"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Psalter Pahlavi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans PsaPahlavi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Rejang"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Runic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Samaritan"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Saurashtra"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Sharada"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Shavian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Siddham"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans SignWriting"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans SignWrit"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Sinhala"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Sogdian"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Sora Sompeng"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Soyombo"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Sundanese"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Syloti Nagri"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Symbols"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Symbols2"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Syriac"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tagalog"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tagbanwa"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tai Le"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tai Tham"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tai Viet"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Takri"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tamil"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tamil Supplement"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Telugu"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Thaana"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Thai"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Adrar"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Agraw Imazighen"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Ahaggar"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Air"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh APT"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Azawagh"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Ghat"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Hawad"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Rhissa Ixa"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh SIL"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tifinagh Tawellemmet"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Tirhuta"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Ugaritic"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Vai"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Wancho"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Warang Citi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Yi"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Zanabazar Square"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Sans Zanabazar"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Color Emoji"
   ed:
     . name: family
-    . mode: prepend
+    . mode: append
     string: "Noto Music"
