@@ -1,6 +1,9 @@
 - match: "my Sans"
   test:
     . name: family
+    string: sans
+  test:
+    . name: family
     string: sans-serif
   ed:
     . name: family
@@ -845,6 +848,9 @@
     string: "Noto Music"
 
 - match: "my Mono"
+  test:
+    . name: family
+    string: mono
   test:
     . name: family
     string: monospace
